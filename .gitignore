@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+livefix.db
+uploads/*
+!uploads/.gitkeep
+.env
